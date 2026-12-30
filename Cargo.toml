@@ -12,7 +12,7 @@
 [package]
 edition = "2021"
 name = "account-model"
-version = "0.2.0"
+version = "0.2.1"
 build = false
 autolib = false
 autobins = false
@@ -20,6 +20,8 @@ autoexamples = false
 autotests = false
 autobenches = false
 description = "Illustrative account-based world state: balances, nonces, transfers, gas, logs, snapshots, checked arithmetic"
+repository = "https://github.com/SuperInstance/account-model"
+homepage = "https://crates.io/crates/account-model"
 documentation = "https://docs.rs/account-model"
 readme = "README.md"
 keywords = [

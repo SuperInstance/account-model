@@ -4,6 +4,11 @@ All notable changes to this crate are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 and the crate follows [Semantic Versioning](https://semver.org/).
 
+## [0.2.1] - 2026-12-30
+
+### Changed
+- Metadata only: add `repository` (GitHub) and `homepage` (crates.io) links; no code changes.
+
 ## [0.2.0] - 2026-12-29
 
 ### Added
